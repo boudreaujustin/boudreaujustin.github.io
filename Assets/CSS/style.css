@@ -163,6 +163,7 @@
  display: inline-block;
  overflow: hidden;
  text-align: center;
+ border-radius:5%; /* Rounded corners for a softer look */
 }
 
 /* Style for the E-Resources Cataloguing certificate */
@@ -170,6 +171,7 @@
   display: inline-block;
   overflow: hidden;
   text-align: center;
+  border-radius:5%; /* Rounded corners for a softer look */
 } 
 
 /* Style for the Creative Commons image */
@@ -180,6 +182,7 @@
   text-align: center;
   height: 100px;
   width: 100px;
+  
 }
 
 /* Style for the RDA image */
@@ -277,6 +280,7 @@
 
 /* Style for the collapsible boxes */
 .collapsible-box {
+  cursor: pointer;
   font-size: 22px;
   font-weight: normal;
   background-color: #f1f1f1;
@@ -288,21 +292,22 @@
   margin-left: 100px;
   margin-right: 100px;
   scroll-margin-top: 60px;
+  list-style: none; /* Remove default list styling */
+
 }
 
 /* Style for the summary of the collapsible boxes */
 .collapsible-box-summary::after {
   cursor: pointer;
-  content: "+";
   font-size: 22px;
   margin-right: 10px;
   padding-left: 10px;
-  font-weight: bold  
+  transition: transform 0.2s ease;
 }
 
 /* Style for the content of the collapsible boxes when they are open */
 .collapsible-box[open] .collapsible-box-summary::after {
-  content: "-";
+ 
   margin-right: 10px;
   font-size: 22px;
 }
