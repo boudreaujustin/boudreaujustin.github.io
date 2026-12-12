@@ -139,6 +139,7 @@
   margin-bottom: 20px;
   background-color: transparent;
   border-radius: 15%; /* Rounded corners for a softer look */
+  border:2px solid #0077B5; /* LinkedIn blue border */
  }
 
  /* Style for the GitHub icon */
@@ -205,6 +206,8 @@
   width: 250  px;
   background-color: transparent;
 }
+
+
 /* Style for the gallery section */
   .gallery {
     display: flex;
@@ -257,6 +260,7 @@
   margin-right: 20px;
   margin-bottom: 20px;
   border-radius: 5px; /* rounded corners for a softer look */
+  
 }
 
 /* Style for the images inside the hover boxes */
@@ -276,6 +280,7 @@
   z-index: 1;
   transform: scale(1.3);
   overflow: hidden;
+  
 }
 
 /* Style for the collapsible boxes */
@@ -320,6 +325,73 @@
   margin-left: 75px;
   margin-right: 75px;
 }
+/*Style for the container holding the cards inside the collapsible boxes */
+.card-container { 
+  display: flex;
+  gap: 32px; /* Space between cards */
+  margin-top: 12px;
+  flex-wrap: wrap; /* Allows cards to stack on small screens */
+}
+/*Style for the card found in collapsible boxes */
+.card{
+  flex: 1;
+  margin-left: 20px;
+  margin-right: 20px;
+  margin-bottom: 20px;
+  min-width: 200px;
+  flex-direction: column;
+  align-items: center;
+  align-content: center;
+  justify-content: center;
+  text-align: center;
+  width: 400px;
+  height: 250px;
+  padding: 20px;
+  border: 1px solid #E3BA54;
+  border-radius: 5px; /* rounded corners for a softer look */
+  background-color: #f9f9f9;
+}
+
+.card:hover {
+  box-shadow: 0 8px 16px 0 rgba(0,0,0,0.2);
+}
+
+/* Style inputs with type="text", select elements and textareas */
+input[type=text], select, textarea {
+  width: 100%; /* Full width */
+  padding: 12px; /* Some padding */ 
+  border: 1px solid #E3BA54; /* Gray border */
+  border-radius: 5px; /* Rounded borders */
+  box-sizing: border-box; /* Make sure that padding and width stays in place */
+  margin-top: 6px; /* Add a top margin */
+  margin-bottom: 16px; /* Bottom margin */
+  resize: vertical; /* Allow the user to vertically resize the textarea (not horizontally) */
+}
+
+/* Style the submit button with a specific background color etc */
+input[type=submit] {
+  background-color: #30d121;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+
+input[type=submit]:hover {
+  background-color: #2aa51d; /* Slightly darker shade of the original color */
+}
+
+/* Add a background color and some padding around the form */
+.formcontainer {
+  border-radius: 5px;
+  background-color: transparent;
+  border: 1px solid #30d1212c;
+  padding: 20px;
+  margin-top: 20px;
+}
+
 
 /* Style for the footer */
 .footer{
