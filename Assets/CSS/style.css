@@ -3,7 +3,7 @@
   .navbar { 
   overflow: hidden;
   background-color: #547AE3;
-  position: fixed;
+  position: fixed; /*ensures fixed position */
   top: 0; 
   left: 0;
   right: 0;
@@ -19,7 +19,7 @@
 .navbar a {
   float: left;
   display: block;
-  color: white; 
+  color: white; /* white text for better contrast */
   text-align: left;
   padding: 20px;
   text-decoration: none;
@@ -29,7 +29,7 @@
 /* Settings for the hover effect on the navigation bar links */
 .navbar a:hover {
   background: #ddd;
-  color: rgb(22, 55, 70);
+  color: rgb(22, 55, 70); /* dark text for better contrast when hovering over links */
 }
 
 /* Style for the main content section */
@@ -43,8 +43,8 @@
 /* Style for the paragraphs in the main content section */
 .main .p2 {
   text-align: right;
-  margin-right: 35px;
-  font-size: 20px;
+  margin-right: 35px; /*maintained margin consistency for paragraphs sections */
+  font-size: 20px; /*maintained font size consistency for paragraphs sections */
 }
 
 /* Style for the paragraphs in the main content section */
@@ -58,7 +58,7 @@
   .main .p4 {
   text-align: left;
   margin-right: 35px;
-  font-size: 22px;
+  font-size: 20px;
   }
 
 /* Style for the headings in the main content section */
@@ -69,9 +69,9 @@
   font-weight: bold;
 }
 
-/* Style for the headings in the main content section */
+/* Style for the headings in the certifications, areas of interest, and contact sections */
 .h2 {
-  font-size: 22px;
+  font-size: 24px;
   text-align: center;
   margin-right: 35px;
   scroll-margin-top: 75px;
@@ -81,7 +81,7 @@
 .p1 {
   text-align: right;
   margin-right: 35px;
-  font-size: 20px;
+  font-size: 20px; /*maintained font size consistency for paragraphs sections */
   font-weight: bold;
 }
 
@@ -101,8 +101,8 @@
 
 /* Style for the logo image */
 .logo {
-  font-family: 'Castellar', sans-serif; /* Distinctive font, complements Lato script */
-  font-size: 28px;                      /* Larger than normal text */
+  font-family: 'Castellar'; /* Distinctive font, complements Lato script */
+  font-size: 28px;                      
   font-weight:500;                      /* Extra bold */
   text-decoration: none;                /* No underline */
   color: #1a1a1a;                        
@@ -128,10 +128,7 @@
 /* Style for the LinkedIn icon */
  .linkedin {
   display: inline-block;
-  text-align: center;
-  align-items: center;
-  justify-content: center;
-  height: 50px;
+  height: 50px; /*kept both social media icons same height and width for consistency */
   width: 50px;
   margin-top: 20px;
   margin-left: 20px;
@@ -145,18 +142,14 @@
  /* Style for the GitHub icon */
  .github {
   display: inline-block;
-  text-align: center;
-  align-items: center;
-  justify-content: center;
-  height: 50px;
+  height: 50px; /*kept both social media icons same height and width for consistency */
   width: 50px;
   margin-top: 20px;
   margin-left: 10px;
   margin-right: 20px;
   margin-bottom: 20px;
-  background-color: transparent;
   border: none;
-  border-radius: 49%; /* Rounded corners for a softer look */
+  border-radius: 50%; /* Rounded corners for a softer look */
  }
 
  /* Style for the Serials Cataloguing certificate */
@@ -180,8 +173,7 @@
   display: block;
   margin: 0 auto;
   overflow: hidden;
-  text-align: center;
-  height: 100px;
+  height: 100px; /*kept areas of interest files same height for consistency */
   width: 100px;
   
 }
@@ -191,8 +183,7 @@
   display: block;
   margin: 0 auto;
   overflow: hidden;
-  text-align: center;
-  height: 100px;
+  height: 100px; /*kept areas of interest files same height for consistency */
   width: 200px;
 }
   
@@ -201,8 +192,7 @@
   display: block ;
   margin: 0 auto;
   overflow: hidden;
-  text-align: center;
-  height: 100px;
+  height: 100px; /*kept areas of interest files same height for consistency */
   width: 250  px;
   background-color: transparent;
 }
@@ -218,9 +208,9 @@
 /* Style for the text boxes */
   .text-box {
     width: 300px;
-    padding: 15px;             /* Space between the text and the border */
-    border: 2px solid #E3BA54;    /* The visible box outline */
-    background-color: #ffffff; /* Optional background color */
+    padding: 15px;          
+    border: 2px solid #E3BA54;    
+    background-color: white; /*made white to match logo / picture files on cards */
     border-radius: 5px;        /* rounded corners for a softer look */
     align-items: left;
     align-content: left;
@@ -232,9 +222,9 @@
 /* Style for the CV box */
 .cvbox {
     width: 135px;
-    padding: 15px;             /* Space between the text and the border */
-    border: 2px solid #E3BA54;    /* The visible box outline */
-    background-color: #ffffff; /* Optional background color */
+    padding: 15px;            
+    border: 2px solid #E3BA54;   
+    background-color: transparent;
     border-radius: 5px;        /* rounded corners for a softer look */
     align-items: center;
     justify-content: center;
@@ -251,7 +241,7 @@
   background-color: #f1f1f1;
   border: 1px solid #E3BA54;
   width: 300px;
-  height: max-content;
+  height: 300px;
   padding: 20px;
   transition: background-color 0.3s ease;
   overflow: hidden;
@@ -274,11 +264,10 @@
 .hover-box:hover {
   background-color: #e1e1e1;  
   border-color: #E3BA54;
-  box-shadow: 0 4px 8px rgba(187, 186, 186, 0.1);
   transform: translateY(-12px);
   position: relative;
   z-index: 1;
-  transform: scale(1.3);
+  transform: scale(1.3); /*enlarges the image on hover to see details on certificates */
   overflow: hidden;
   
 }
@@ -298,7 +287,6 @@
   margin-right: 100px;
   scroll-margin-top: 60px;
   list-style: none; /* Remove default list styling */
-
 }
 
 /* Style for the summary of the collapsible boxes */
@@ -307,7 +295,7 @@
   font-size: 22px;
   margin-right: 10px;
   padding-left: 10px;
-  transition: transform 0.2s ease;
+  transition: transform 0.8s ease;
 }
 
 /* Style for the content of the collapsible boxes when they are open */
@@ -330,7 +318,7 @@
   display: flex;
   gap: 32px; /* Space between cards */
   margin-top: 12px;
-  flex-wrap: wrap; /* Allows cards to stack on small screens */
+  flex-wrap: wrap; /* Allows cards to stack when compressed / on mobile */
 }
 /*Style for the card found in collapsible boxes */
 .card{
@@ -359,13 +347,13 @@
 /* Style inputs with type="text", select elements and textareas */
 input[type=text], select, textarea {
   width: 100%; /* Full width */
-  padding: 12px; /* Some padding */ 
-  border: 1px solid #E3BA54; /* Gray border */
+  padding: 12px; 
+  border: 1px solid #E3BA54; 
   border-radius: 5px; /* Rounded borders */
   box-sizing: border-box; /* Make sure that padding and width stays in place */
-  margin-top: 6px; /* Add a top margin */
-  margin-bottom: 16px; /* Bottom margin */
-  resize: vertical; /* Allow the user to vertically resize the textarea (not horizontally) */
+  margin-top: 6px; 
+  margin-bottom: 16px; 
+  resize: vertical; /* vertically resizes the text box */
 }
 
 /* Style the submit button with a specific background color etc */
@@ -387,7 +375,6 @@ input[type=submit]:hover {
 .formcontainer {
   border-radius: 5px;
   background-color: transparent;
-  border: 1px solid #30d1212c;
   padding: 20px;
   margin-top: 20px;
 }
@@ -398,7 +385,5 @@ input[type=submit]:hover {
   text-align: center;
   padding: 0px;
   background-color: transparent;  /* Transparent background for a cleaner look */
-  border-top: 0px solid #ccc;
-  margin-top: 20px;
 }
 
