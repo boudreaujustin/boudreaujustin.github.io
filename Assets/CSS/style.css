@@ -194,7 +194,17 @@
   overflow: hidden;
   height: 100px; /*kept areas of interest files same height for consistency */
   width: 250  px;
+ 
+}
+
+.lja{
+  display: block ;
+  margin: 0 auto;
+  overflow: hidden;
+  height: 50px; /*kept areas of interest files same height for consistency */
+  width: 100  px;
   background-color: transparent;
+  border-radius: 11%; /* Rounded corners for a softer look */
 }
 
 
@@ -219,25 +229,13 @@
     display: block;
   }
 
-/* Style for the CV box */
-.cvbox {
-    width: 135px;
-    padding: 15px;            
-    border: 2px solid #E3BA54;   
-    background-color: transparent;
-    border-radius: 5px;        /* rounded corners for a softer look */
-    align-items: center;
-    justify-content: center;
-    display: block;
-    margin: auto;
-  }
-
 /* Style for the hover boxes */
 .hover-box {
+  align-items: center;
+  justify-content: center;
   display: inline-block; 
   text-align: center;
   gap: 20 px;
-  text-align: center;
   background-color: #f1f1f1;
   border: 1px solid #E3BA54;
   width: 300px;
@@ -246,7 +244,7 @@
   transition: background-color 0.3s ease;
   overflow: hidden;
   margin-top: 20px;
-  margin-left: 250px;
+  margin-left: 100px;
   margin-right: 20px;
   margin-bottom: 20px;
   border-radius: 5px; /* rounded corners for a softer look */
@@ -283,8 +281,8 @@
   padding: 10px;
   margin-bottom: 10px;
   margin-bottom: 40px;
-  margin-left: 100px;
-  margin-right: 100px;
+  margin-left: 100px; /*added a significant margin to the left and right of the collapsible boxes */
+  margin-right: 100px; /*added a significant margin to the left and right of the collapsible boxes */
   scroll-margin-top: 60px;
   list-style: none; /* Remove default list styling */
 }
@@ -313,6 +311,7 @@
   margin-left: 75px;
   margin-right: 75px;
 }
+
 /*Style for the container holding the cards inside the collapsible boxes */
 .card-container { 
   display: flex;
@@ -320,6 +319,7 @@
   margin-top: 12px;
   flex-wrap: wrap; /* Allows cards to stack when compressed / on mobile */
 }
+
 /*Style for the card found in collapsible boxes */
 .card{
   flex: 1;
@@ -344,7 +344,7 @@
   box-shadow: 0 8px 16px 0 rgba(0,0,0,0.2);
 }
 
-/* Style inputs with type="text", select elements and textareas */
+/*style for the form elements in the contact section */
 input[type=text], select, textarea {
   width: 100%; /* Full width */
   padding: 12px; 
@@ -356,7 +356,7 @@ input[type=text], select, textarea {
   resize: vertical; /* vertically resizes the text box */
 }
 
-/* Style the submit button with a specific background color etc */
+/* style for the submit button*/
 input[type=submit] {
   background-color: #30d121;
   color: white;
