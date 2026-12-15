@@ -67,7 +67,7 @@
 
 /* Style for the headings in the main content section */
 .h1 {
-  text-align: right;
+  text-align: center;
   margin-right: 35px;
   font-size: 48px;
   font-weight: bold;
@@ -394,18 +394,18 @@ input[type=submit]:hover {
 
     @media screen and (min-width: 600px) {
         .left, .main, .right {
-            width: 33.33%; /* Each section takes up one-third of the width */
+            width: 33.33%; 
         }
         .hover-box {
-            width: 190px; /* Fixed width for hover boxes on larger screens */
+            width: 190px; 
             flex-direction: row; /* Arrange hover boxes in a row */
         }
         .navbar {
-            justify-content: space-between; /* Space out navigation links */
+            justify-content: space-around; /* Distribute navigation links evenly */
         }
         .collapsible-box {
-            margin-left: 100px; /* Increase left margin for larger screens */
-            margin-right: 100px; /* Increase right margin for larger screens */
+            margin-left: 100px; 
+            margin-right: 100px;
             margin-bottom: 40px;
         }
     }
